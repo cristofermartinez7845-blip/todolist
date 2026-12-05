@@ -26,7 +26,7 @@ function App() {
           onKeyDown={(e) => e.key === "Enter" && agregar()}
           placeholder="Escribe una tarea..."
         />
-        <button onClick={agregar}>Agregar</button>
+        <button onClick={agregar}>Agregar una tarea</button>
       </div>
       <ul>
         {tareas.map((t) => (
